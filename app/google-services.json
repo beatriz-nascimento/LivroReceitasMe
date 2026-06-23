@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "320448275008",
+    "project_id": "receitas-8caae",
+    "storage_bucket": "receitas-8caae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320448275008:android:f563eb32e45311620835a5",
+        "android_client_info": {
+          "package_name": "com.dhiego.livroreceitas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "320448275008-9lpoo0bt4svd6pe8jann886j115kjtll.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dhiego.livroreceitas",
+            "certificate_hash": "4814473cfb43c908c395f355e7d0b6fad068e89f"
+          }
+        },
+        {
+          "client_id": "320448275008-blf6ko3dl21sjh8rhiuev5pt09gk07il.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdTwDNe0vq9-KBJyt8_-k0NTkgen715fY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "320448275008-blf6ko3dl21sjh8rhiuev5pt09gk07il.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
